@@ -167,6 +167,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo7 | [`chapitre-11/exo7-le_meme_test_sur_les_deux_backends`](chapitre-11/exo7-le_meme_test_sur_les_deux_backends) |
 | exo8 | [`chapitre-11/exo8-lire_un_fichier_qu_on_n_a_pas_ecrit`](chapitre-11/exo8-lire_un_fichier_qu_on_n_a_pas_ecrit) |
 | exo9 | [`chapitre-11/exo9-le_champ_qui_decide`](chapitre-11/exo9-le_champ_qui_decide) |
+| exo10 | [`chapitre-11/exo10-le_test_numerique_qui_prouve`](chapitre-11/exo10-le_test_numerique_qui_prouve) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.

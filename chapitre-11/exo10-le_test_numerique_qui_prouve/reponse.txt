@@ -1,0 +1,21 @@
+Les deux configurations comparees :
+Les deux relevés viennent de deux exécutions séparées du même test sans tête. Le test crée la session avec window = nullptr (aucune fenêtre, aucune entrée) et pose une pose scriptée : lacet 0, tangage 0, tête à 1,70 m, écart interpupillaire de 63 mm, 72 Hz, anneau de trois images.
+- valeurs-sim.txt vient de « test sim » : le backend simulateur, demandé directement.
+- valeurs-autre.txt vient de « test openxr » : le backend OpenXR, demandé.
+Je n'ai ni casque ni runtime OpenXR. La console de la seconde exécution le dit : « [NKXR/OpenXR] Aucun runtime actif au registre (SOFTWARE\Khronos\OpenXR\1). », puis « Ni loader, ni runtime actif - backend indisponible. », puis « [test] OpenXR indisponible : REPLI sur le simulateur ». La seconde configuration est donc le chemin complet de demande d'OpenXR suivie du repli, et pas un vrai casque. Je le dis ici plutôt que de le cacher.
+
+Ce que ce test prouve :
+L'application obtient les mêmes nombres quel que soit le chemin par lequel la session a été créée. comparaison.txt le montre sur les dix trames :
+- l'écart d'image vaut 0 partout : l'anneau donne 0, 1, 2, 0, 1, 2… dans les deux relevés ;
+- les écarts x et y valent 0 partout : l'œil gauche est à x = -31, y = 1700 millièmes de mètre, soit la moitié des 63 mm à gauche, à hauteur des yeux ;
+- la cadence est la même, une période d'environ 13 889 microsecondes (72 Hz).
+Le repli ne laisse donc rien derrière lui qui change le résultat.
+Les seuls écarts portent sur l'instant prédit : 0 à 5 microsecondes selon la trame (5 aux trames 5 et 9, 4 à la trame 4, 1 ou 0 ailleurs). Ils ne viennent pas du backend. Le simulateur date ses trames avec l'horloge réelle de la machine, et la boucle du test se cale sur la période par une attente active : quelques microsecondes d'écart sont la précision de cette attente d'une exécution à l'autre. Deux lancements de « test sim » donneraient le même genre d'écart. C'est pour cela que l'instant est relevé relativement à la trame 0, et qu'il faudrait le comparer avec une tolérance de quelques microsecondes, alors que l'image et la pose se comparent exactement.
+
+Ce qu'il ne prouve pas :
+Il ne prouve pas qu'un vrai casque donnerait les mêmes nombres : aucun runtime OpenXR n'a répondu, et les deux relevés viennent du simulateur. Il ne dit rien non plus :
+- du rendu : il n'y a ni fenêtre ni image dessinée ;
+- de la liaison Vulkan ;
+- des entrées : la pose est figée et il n'y a aucune manette ;
+- des performances.
+Sur un vrai casque, l'instant et la position ne seraient de toute façon pas les mêmes : cadence de 72 ou 90 Hz, écart interpupillaire mesuré, tête réelle. Pour comparer simulateur et casque, il faudrait s'en tenir à des grandeurs qui ne dépendent pas du matériel, comme l'index d'image ou une pose scriptée par le runtime lui-même.
