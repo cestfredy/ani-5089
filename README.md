@@ -161,6 +161,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo1 | [`chapitre-11/exo1-l_ordre_des_repliements`](chapitre-11/exo1-l_ordre_des_repliements) |
 | exo2 | [`chapitre-11/exo2-ce_que_le_runtime_annonce`](chapitre-11/exo2-ce_que_le_runtime_annonce) |
 | exo3 | [`chapitre-11/exo3-session_d_abord_device_ensuite`](chapitre-11/exo3-session_d_abord_device_ensuite) |
+| exo4 | [`chapitre-11/exo4-ce_qu_un_vrai_casque_demande`](chapitre-11/exo4-ce_qu_un_vrai_casque_demande) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
