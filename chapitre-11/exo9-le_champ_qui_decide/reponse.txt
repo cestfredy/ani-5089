@@ -1,0 +1,14 @@
+Ce qui a change :
+Une seule ligne : le champ BACKEND_CHOISI, qui passe de NK_XR_BACKEND_SIMULATOR à NK_XR_BACKEND_OPENXR. diff.txt ne montre rien d'autre. Ce champ est recopié dans desc.backend, et desc.backend n'est lu qu'à un seul endroit, la fonction Fabriquer() de fabrique.cpp, à l'initialisation. Je n'ai pas de casque, et un repli a donc eu lieu : la seconde exécution a demandé OpenXR et s'est repliée sur le simulateur. Le journal le dit en clair, dans cet ordre :
+- « [NKXR/OpenXR] Aucun runtime actif au registre (SOFTWARE\Khronos\OpenXR\1). » ;
+- « [NKXR/OpenXR] Ni loader, ni runtime actif - backend indisponible. » ;
+- « [Fabrique] backend demande : OPENXR. Tout repli sera journalise. » ;
+- « [Fabrique] OpenXR indisponible ou non lie : REPLI sur le simulateur. » ;
+- « [Fabrique] systeme : NKXR Simulator (simulateur), rendu 637x703 par oeil ».
+Il y a même une seconde raison, à dire aussi : le moteur est construit ici sans le SDK Vulkan, donc la liaison Vulkan au casque (LierLeCasque) n'est pas compilée sur cette machine. Même avec un runtime présent, elle n'aurait pas pu aboutir, et le repli aurait eu lieu quand même. Le repli est un chemin de code, pas un message : la session OpenXR ratée est détruite, le descripteur du périphérique est remis à zéro, et la fabrique repart sur le simulateur. casque.png montre donc ce que j'ai obtenu en demandant le casque : le simulateur après repli, pas une image de casque.
+
+Ce qui n'a pas change :
+Tout le reste. La boucle (événements, attente, début, actions, vues, rendu des deux yeux, fin de trame toujours soumise) ne contient aucune condition de backend. SubmitEyes est appelé à chaque trame rendue : le simulateur l'accepte sans rien faire, et la provenance des images d'œil est une donnée décidée par la fabrique (un pointeur de fonction, ImagesNeutres ou ImagesVulkan), pas un if dans la boucle. La scène, la pose figée (lacet 0, tangage -8 degrés, yeux à 1,70 m) et la trame capturée (la 60e, œil gauche) sont les mêmes. simulateur.png et casque.png sont identiques à l'octet près : c'est attendu, puisque le repli redonne exactement le simulateur. Cela prouve que le repli ne laisse rien d'hybride derrière lui, pas que le casque afficherait la même image.
+
+Ou je testerais si j'avais un casque :
+D'abord dans la fabrique, là où sont concentrées toutes les différences. Je vérifierais trois choses dans l'ordre : que la session OpenXR se crée (runtime trouvé), que le périphérique Vulkan soit créé après elle avec les extensions et la carte que le runtime exige, et que BindVulkan réussisse. Puis la taille de rendu (recommandée par le runtime, à l'échelle 0,85) et la soumission des images au compositeur par SubmitEyes. Enfin, je lancerais le même test numérique sans tête (exercice 10) sur une pose scriptée, pour comparer des nombres et pas seulement des images. La boucle, elle, ne devrait pas avoir à changer. Si elle devait changer, c'est que l'abstraction aurait cédé.

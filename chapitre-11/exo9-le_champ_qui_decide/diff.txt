@@ -1,0 +1,11 @@
+--- fabrique.cpp (simulateur)
++++ fabrique.cpp (casque)
+@@ -33,7 +33,7 @@
+ using namespace nkentseu::renderer;
+ namespace nkxr = nkentseu::xr;
+ 
+-static const nkxr::NkXrBackendType BACKEND_CHOISI = nkxr::NkXrBackendType::NK_XR_BACKEND_SIMULATOR;
++static const nkxr::NkXrBackendType BACKEND_CHOISI = nkxr::NkXrBackendType::NK_XR_BACKEND_OPENXR;
+ 
+ using ImagesNatives = void (*)(NkIDevice*, NkRenderer*, NkOffscreenTarget* const*, uint64 out[4]);
+ 
