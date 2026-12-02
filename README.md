@@ -154,5 +154,11 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo9 | [`chapitre-10/exo9-la_pose_du_rendu_contre_la_pose_fraiche`](chapitre-10/exo9-la_pose_du_rendu_contre_la_pose_fraiche) |
 | exo10 | [`chapitre-10/exo10-la_boucle_qui_ne_reprend_jamais`](chapitre-10/exo10-la_boucle_qui_ne_reprend_jamais) |
 
+## chapitre-11
+
+| Exercice | Dossier |
+|---|---|
+| exo1 | [`chapitre-11/exo1-l_ordre_des_repliements`](chapitre-11/exo1-l_ordre_des_repliements) |
+
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
