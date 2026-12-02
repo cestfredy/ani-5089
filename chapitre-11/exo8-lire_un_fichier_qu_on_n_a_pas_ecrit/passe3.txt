@@ -1,0 +1,23 @@
+Fichier lu : Kernel/Runtime/NKXR/src/NKXR/NkXrSession.cpp (315 lignes, moteur Nkentseu)
+
+Ma question :
+Que se passe-t-il quand l'application appelle EndFrame alors qu'une image d'oeil est encore acquise
+(elle a oublie ReleaseImage) ? Et est-ce que la boucle peut repartir ensuite ?
+
+Le chemin que j'ai suivi :
+1. NkXrSession::EndFrame commence par verifier qu'une trame est ouverte (mFrameOpen). Si aucune ne
+   l'est, il refuse et journalise "aucune frame ouverte" : on ne finit pas ce qu'on n'a pas commence.
+2. S'il y a une couche de projection (info.projection non nul), il parcourt les deux yeux et regarde
+   la chaine de chacun. Pour une chaine encore acquise (IsAcquired), il journalise quel oeil est en
+   faute et nomme le geste manquant (ReleaseImage).
+3. Dans ce cas il remet mFrameOpen a faux AVANT de rendre faux, et il n'appelle pas le backend : la
+   soumission fautive n'arrive jamais au compositeur.
+4. Je suis alors remonte a WaitFrame : son seul refus porte sur mFrameOpen. Comme la trame a ete
+   fermee a l'etape 3, l'attente suivante est acceptee. De meme, BeginFrame accepte de rouvrir.
+5. Dernier maillon, dans NkXrSwapchain.h : AcquireImage refuse un double emprunt, et ReleaseImage
+   fait avancer l'index. Tant que l'application ne relache pas, la chaine reste bloquee sur la meme
+   image, et chaque EndFrame suivant sera refuse de la meme facon, avec le meme message.
+
+Reponse : la faute est refusee a l'endroit ou elle est nommable, la trame est quand meme fermee pour
+que la boucle ne se bloque pas, et le message dit exactement quel geste manque. Sur un vrai casque,
+la meme faute donnerait un scintillement ou une image fausse, sans aucune explication.

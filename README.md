@@ -165,6 +165,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo5 | [`chapitre-11/exo5-les_conditions_qui_ont_fui`](chapitre-11/exo5-les_conditions_qui_ont_fui) |
 | exo6 | [`chapitre-11/exo6-trois_niveaux_et_le_nettoyage_entre_deux`](chapitre-11/exo6-trois_niveaux_et_le_nettoyage_entre_deux) |
 | exo7 | [`chapitre-11/exo7-le_meme_test_sur_les_deux_backends`](chapitre-11/exo7-le_meme_test_sur_les_deux_backends) |
+| exo8 | [`chapitre-11/exo8-lire_un_fichier_qu_on_n_a_pas_ecrit`](chapitre-11/exo8-lire_un_fichier_qu_on_n_a_pas_ecrit) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.

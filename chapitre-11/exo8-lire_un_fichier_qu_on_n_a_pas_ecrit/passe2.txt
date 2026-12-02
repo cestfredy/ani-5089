@@ -1,0 +1,20 @@
+Fichier lu : Kernel/Runtime/NKXR/src/NKXR/NkXrSession.cpp (315 lignes, moteur Nkentseu)
+
+Ce que ce fichier expose :
+La frontiere est la classe NkXrSession (declaree dans NkXrSession.h) et la fabrique de backend
+NkXrBackendFactory. Le reste du programme ne voit que ceci :
+- creer et detruire : NkXrSession::Create(desc) et NkXrSession::Destroy(session), qui remet le
+  pointeur a nul ; c'est le seul chemin documente, le seul qui gere backend et chaines ;
+- la liaison graphique d'un vrai casque, dans l'ordre : GetVulkanRequirements, GetVulkanPhysicalDevice,
+  BindVulkan, puis CreateHmdSwapchains et SubmitEyes ;
+- le systeme et le cycle de vie : GetSystemInfo, GetState, PollEvent, Begin, End, RequestExit ;
+- la boucle de trame : WaitFrame, BeginFrame, EndFrame ;
+- les vues et les espaces : LocateViews, LocateSpace ;
+- les chaines d'images : CreateSwapchain, DestroySwapchain ;
+- les actions : AttachActionSet, SyncActions, GetActionStateBool / Float / Vec2, LocateActionPose,
+  ApplyHaptic, LocateHand ;
+- la restitution : GetPerfMetrics, GetDisplayRefreshRates, GetDisplayRefreshRate,
+  RequestDisplayRefreshRate, GetVisibilityMask ;
+- l'horloge XR : Now(), statique.
+Rien du backend ne passe cette frontiere : aucun type OpenXR ni Vulkan n'y apparait (les handles
+graphiques sont des void* ou des uint64), et les espaces ne la traversent que par leur type.

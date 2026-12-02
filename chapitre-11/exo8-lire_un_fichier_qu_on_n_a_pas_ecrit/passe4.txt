@@ -1,0 +1,22 @@
+Fichier lu : Kernel/Runtime/NKXR/src/NKXR/NkXrSession.cpp (315 lignes, moteur Nkentseu)
+
+Decision 1 :
+Dans Destroy, les chaines d'images que l'application a oublie de detruire sont liberees par la
+session, mais un avertissement donne leur nombre. Ce que cela evite : une fuite memoire a chaque
+session (si la session ne liberait rien), et en meme temps un bogue cache (si elle liberait en
+silence). Le commentaire le dit : c'est un bogue de l'application, pas un service ; on le repare
+sans le taire.
+
+Decision 2 :
+EndFrame refuse une couche qui reference une image encore acquise, et ferme quand meme la trame.
+Ce que cela evite : le bogue de synchronisation classique, qui sur un casque se voit comme un
+scintillement inexplique, loin de sa cause. Et en fermant la trame malgre le refus, il evite un
+second probleme : une trame restee ouverte bloquerait le WaitFrame suivant, et la boucle se figerait
+sans que la vraie faute soit visible.
+
+Decision 3 :
+SyncActions ne route les entrees qu'en etat FOCUSED, et AttachActionSet refuse un second
+attachement. Ce que cela evite : qu'une application recoive des clics pendant qu'un menu systeme ou
+une autre application du casque a la main ; et qu'un re-attachement en cours de route invalide les
+poignees d'action deja distribuees a l'application. C'est la meme regle qu'OpenXR, appliquee des le
+simulateur pour qu'elle ne surprenne pas sur le casque.

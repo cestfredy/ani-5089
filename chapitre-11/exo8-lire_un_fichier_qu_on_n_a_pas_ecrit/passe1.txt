@@ -1,0 +1,15 @@
+Fichier lu : Kernel/Runtime/NKXR/src/NKXR/NkXrSession.cpp (315 lignes, moteur Nkentseu)
+
+Ce que l'en-tete annonce :
+Le fichier implemente la session XR, le point d'entree unique de l'application. Son en-tete, complete
+par celui de NkXrSession.h qu'il implemente, dit que la session n'est qu'une enveloppe mince autour
+du backend : presque tout le travail (suivi de la tete,
+materiel, composition) est delegue au backend choisi, simulateur ou OpenXR. Ce qu'il ajoute, ce sont
+des garde-fous : il refuse les transitions d'etat illegales et les trames mal imbriquees, et il le
+DIT au journal a chaque refus. L'en-tete donne la raison de ce choix : une transition illegale
+silencieuse est la premiere cause de "ca marche sur le simulateur, pas sur le casque", parce qu'un
+vrai runtime sanctionne ces fautes sans rien dire. Il annonce aussi une repartition de la propriete :
+la session possede les chaines d'images, le backend ne possede que le suivi et le materiel.
+
+Ce qu'il ne fait pas : il ne compose rien, ne rend rien et ne parle a aucun casque lui-meme ; il ne
+corrige pas les fautes de l'application, il les refuse et les nomme.
