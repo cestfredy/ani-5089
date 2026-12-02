@@ -163,6 +163,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo3 | [`chapitre-11/exo3-session_d_abord_device_ensuite`](chapitre-11/exo3-session_d_abord_device_ensuite) |
 | exo4 | [`chapitre-11/exo4-ce_qu_un_vrai_casque_demande`](chapitre-11/exo4-ce_qu_un_vrai_casque_demande) |
 | exo5 | [`chapitre-11/exo5-les_conditions_qui_ont_fui`](chapitre-11/exo5-les_conditions_qui_ont_fui) |
+| exo6 | [`chapitre-11/exo6-trois_niveaux_et_le_nettoyage_entre_deux`](chapitre-11/exo6-trois_niveaux_et_le_nettoyage_entre_deux) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
