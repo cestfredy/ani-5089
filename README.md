@@ -169,5 +169,11 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo9 | [`chapitre-11/exo9-le_champ_qui_decide`](chapitre-11/exo9-le_champ_qui_decide) |
 | exo10 | [`chapitre-11/exo10-le_test_numerique_qui_prouve`](chapitre-11/exo10-le_test_numerique_qui_prouve) |
 
+## chapitre-12
+
+| Exercice | Dossier |
+|---|---|
+| exo1 | [`chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas`](chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas) |
+
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
