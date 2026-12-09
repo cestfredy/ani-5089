@@ -1,0 +1,22 @@
+Ma formule :
+gpu = 4928 + 21280 × pixels / 1 000 000, en microsecondes, où pixels est le nombre de pixels par œil. Elle a deux nombres : un coût fixe de 4928 µs, payé quelle que soit l'échelle, et une pente de 21 280 µs par million de pixels et par œil.
+Ce qui l'a produite, ce sont les trois mesures de mesures.txt. C'est la droite des moindres carrés passant par les trois points (pixels, gpu). Elle passe à 62, 136 et 74 µs des mesures, moins que l'écart entre deux lancements de la même échelle (12 265, 11 690 puis 12 330 µs à l'échelle 1,00).
+Les conditions de mesure :
+- Ma salle est rendue en stéréo : deux yeux, chacun dans sa cible hors écran, à une taille recommandée de 560 × 616 par œil multipliée par l'échelle. Chaque dimension est tronquée séparément.
+- Rien d'autre ne change d'une mesure à l'autre : même vue, même scène, mêmes réglages. Le soleil ne porte pas d'ombre et l'occlusion ambiante est coupée, pour que l'échelle 1,00 tienne encore dans la trame.
+- La boucle est cadencée à 60 Hz par le programme, sans attente de l'écran.
+- Chaque nombre est la médiane de 300 trames, après 60 trames d'échauffement.
+- La cadence ne bouge pas : 59,99 ou 60,00 images par seconde aux trois échelles. Il restait donc de la marge, et la formule mesure bien le rendu et non une attente.
+Comment j'ai mesuré le temps GPU :
+- Avec l'interface OpenGL, le programme attend la fin du travail du GPU (glFinish) après chaque soumission. Le temps GPU va de la soumission de la trame à la fin de ce travail.
+- Je n'ai pas pris le chrono GPU du moteur : il rend la période de la trame, pas le travail. Il donnait 16,6 ms même à l'échelle 0,30, où le GPU n'avait presque rien à faire.
+- Je n'ai pas pris DX11 non plus : l'attente du moteur s'y réduit à un Flush, qui n'attend pas la fin du GPU.
+- Ce temps comprend un peu de travail du processeur (l'envoi des ordres à OpenGL). Une partie du coût fixe vient donc de là, et non du GPU seul.
+Le temps CPU est la préparation de la trame, des deux yeux jusqu'à la soumission. Il reste autour d'une milliseconde et ne dépend pas de l'échelle. Les 1848 µs à 0,70 sont une perturbation de ce lancement : 990 et 1319 µs aux deux essais précédents à la même échelle.
+
+Ce qu'elle predit a 0,60 :
+À l'échelle 0,60, chaque œil fait 560 × 600 / 1000 = 336 sur 616 × 600 / 1000 = 369, soit 123 984 pixels. La formule prédit 4928 + 21 280 × 123 984 / 1 000 000 = 4928 + 2638 = 7566 µs.
+Je l'ai ensuite mesuré, une seule fois, dans les mêmes conditions : 6677 µs, à 60 images par seconde. La prédiction est trop haute d'environ 900 µs, soit 13 %. Deux essais antérieurs à 0,60 avaient donné 7262 et 6841 µs. L'écart n'est donc qu'un peu plus grand que le bruit d'un lancement à l'autre sur cet ordinateur portable, mais il va dans un sens : sous 0,70, le temps baisse plus vite que la droite. Trois points pris entre 0,70 et 1,00 ne disent pas tout ce qui se passe en dessous.
+Ce que la formule dit avant de recompiler :
+- Le levier de l'échelle ne peut jamais descendre sous le coût fixe de 4928 µs. À l'échelle 1,00, il ne peut rendre que 12 330 − 4928 = 7402 µs, et chaque marche coûte de moins en moins : on passe de 12 268 µs prédits à 1,00 à 5221 µs à 0,20.
+- Quand le budget est sous le coût fixe, aucune échelle ne le tiendra. Il faut alors toucher à la scène, aux ombres, aux effets ou au nombre d'ordres, pas à l'échelle.
