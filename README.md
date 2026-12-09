@@ -176,6 +176,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo1 | [`chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas`](chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas) |
 | exo2 | [`chapitre-12/exo2-la_salle_qui_va_deux_fois_trop_vite`](chapitre-12/exo2-la_salle_qui_va_deux_fois_trop_vite) |
 | exo3 | [`chapitre-12/exo3-lequel_des_deux_vous_limite`](chapitre-12/exo3-lequel_des_deux_vous_limite) |
+| exo4 | [`chapitre-12/exo4-ce_qu_une_moyenne_cache`](chapitre-12/exo4-ce_qu_une_moyenne_cache) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
