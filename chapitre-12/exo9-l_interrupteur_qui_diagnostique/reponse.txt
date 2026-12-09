@@ -1,0 +1,22 @@
+Ce qui m'a etonne :
+Dans ma salle, des bandes sombres et floues suivent toutes les arêtes : le long du plafond, dans les coins des murs et au pied des murs. Juste sous l'arête du plafond du mur du fond, il y a même une rangée de petites taches granuleuses, comme une couture. Rien dans la scène ne devrait produire cela. Ces murs sont des pavés gris uniformes, et le soleil ne les touche pas : la salle est fermée par un plafond et le soleil porte ses ombres, donc tout l'intérieur est à l'ombre, éclairé seulement par la lumière ambiante. Aucun objet n'est posé contre ces arêtes. La question était donc : est-ce ma scène, ou est-ce un effet ?
+
+Le poste que j'ai coupe :
+Le post-traitement. interrupteurs.cpp a trois interrupteurs :
+- O pour les ombres, qui changent castShadow du soleil à chaque trame ;
+- P pour le post-traitement, qui coupe occlusion ambiante, halo et anticrénelage ;
+- A pour la seule occlusion ambiante (SSAO).
+Ce sont des touches lues en cours d'exécution, et leur état de départ se règle au lancement par INTER_OMBRES, INTER_POST et INTER_OCCLUSION. Rien ne se recompile : un changement de post-traitement passe par SetPostConfig dans la boucle, et le moteur reconstruit son graphe à la trame suivante.
+La recherche s'est faite en deux exécutions :
+- Couper P a fait disparaître les bandes : c'était donc un effet.
+- Couper seulement A les a fait disparaître aussi. Entre « post-traitement coupé » et « occlusion seule coupée », 3766 pixels sur 2 280 960 diffèrent, d'au plus 7 niveaux : c'est l'anticrénelage sur les bords, rien d'autre.
+sans.png est la capture avec la seule occlusion coupée, puisque c'est elle qui désigne la cause. avec.png est la même trame, la 100e, même pose figée, même cadrage, avec tout allumé. La même exécution relancée redonne une capture identique à l'octet près.
+
+Ce que la comparaison a montre :
+La cause est l'occlusion ambiante en espace écran, avec les réglages par défaut du moteur. Ce n'est pas la géométrie de ma salle.
+- Sur avec.png, le mur du fond tombe de 160 à 152 (sous le plafond) et à 146 (au pied du mur), et de 160 à 155 près des coins. Sur sans.png, il reste à 160 partout.
+- Entre les deux captures, 521 733 pixels sur 2 280 960 changent, jusqu'à 33 niveaux.
+Le rayon de l'occlusion vaut par défaut 0,5 m. Dans une pièce de 4 m, la passe assombrit donc une bande d'une cinquantaine de centimètres de chaque côté de chaque angle rentrant. C'est ce qui donne ces larges dégradés au lieu d'un simple contact dans les coins. La rangée granuleuse sous le plafond est le motif de ses échantillons, que le flou ne lisse pas entièrement à cet endroit.
+Ce n'est pas un défaut de la scène, c'est un réglage d'effet. Pour le corriger, il faut réduire le rayon (ssaoRadius) ou l'intensité (ssaoIntensity) de l'occlusion. Les murs, eux, n'ont pas à bouger.
+La comparaison montre aussi l'inverse : sans l'occlusion, toute ma salle est d'un gris plat, car rien d'autre n'y dessine les arêtes. Le soleil n'entre pas dans une pièce fermée qui porte ses ombres. Le diagnostic est donc l'occlusion, mais le vrai manque d'éclairage vient de la scène.
+Une dernière chose, à dire honnêtement : pendant les mesures de l'exercice 8, j'avais vu un striage en bandes sur le sol et la table. Je ne l'ai pas reproduit ici, à vue et taille de cible égales. Je ne l'ai donc pas retenu comme sujet, faute de pouvoir le montrer allumé puis coupé.
