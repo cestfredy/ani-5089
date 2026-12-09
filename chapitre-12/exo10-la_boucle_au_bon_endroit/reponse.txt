@@ -1,0 +1,18 @@
+Ce qui etait double :
+La mise à jour de la scène. Dans la version fautive, gardée en commentaire dans trame.cpp, la boucle des deux yeux entoure tout : à chaque œil, on fait avancer la scène d'un pas de 13 888 µs, puis on dessine. La scène est donc mise à jour deux fois par trame, ce que le compteur montre à chaque ligne d'avant.txt (scene : 2). Le pas de temps est appliqué deux fois.
+Le cube rouge, qui avance à 1000 mm par seconde, gagne donc 27 à 28 mm par trame au lieu de 13 à 14. À la vingtième trame, il est à 555 mm de son départ dans avant.txt, contre 277 mm dans apres.txt. La position attendue est 20 × 13,888 = 277,8 mm : la salle allait deux fois trop vite.
+Il y avait un second défaut, moins visible dans un relevé : les deux yeux ne voyaient pas la même scène. L'œil gauche était dessiné après la première mise à jour et l'œil droit après la seconde, si bien que le cube avait 14 mm d'écart entre les deux yeux. Dans un casque, cet écart se lit comme une fausse profondeur, ou comme un objet qui tremble.
+Ce qui dépend de l'œil, c'est la caméra et le dessin. La mise à jour de la scène et la lumière n'en dépendent pas, ce sont les mêmes pour les deux yeux.
+
+Ce que la correction a rendu :
+La correction sort la mise à jour de la boucle : la scène avance une fois, puis chaque œil la dessine. Le compteur passe de 2 à 1 à chaque trame d'apres.txt. La position avance de 13 à 14 mm par trame et suit la valeur attendue : 277 mm à la vingtième trame, 555 mm à la quarantième, là où la version fautive en était à 1111 mm.
+En temps, la correction n'a presque rien rendu, et je le dis tel quel. Sur les trames 2 à 20 :
+- avant, la médiane est de 12 675 µs côté GPU et 1395 µs côté processeur ;
+- après, 12 229 et 1279 µs.
+Ces écarts sont plus petits que la variation d'une trame à l'autre sur ce portable (de 10 846 à 15 269 µs côté GPU). Ma mise à jour de scène se résume à ajouter un pas à une position : la faire deux fois ne coûte rien de mesurable. La trame 1 est lente dans les deux relevés, parce que c'est la première image (création des pipelines).
+Le gain se verrait avec une vraie mise à jour, par exemple de la physique, de l'animation ou du tri. Mais ce n'est pas l'essentiel : ce que la correction a rendu, c'est une salle qui va à la bonne vitesse et deux yeux qui voient le même instant.
+Les temps sont mesurés sous OpenGL. Le temps GPU va de la soumission de la trame à la fin du travail du GPU (glFinish), comme à l'exercice 8. Le temps processeur couvre la préparation de la trame, jusqu'à sa soumission. La boucle est cadencée à 72 Hz.
+
+Comment je l'ai vu sans mesurer :
+J'ai posé dans la scène un repère gris au point de départ du cube, et une marque verte, au sol, là où le cube devrait être à cet instant. La marque est calculée à partir du numéro de trame, pas à partir de la scène. Dans la version juste, le cube est posé sur la marque à chaque image. Dans avant.png (40e trame, œil gauche), le cube est deux fois plus loin du repère gris que la marque verte : il l'a dépassée. Sans le moindre chiffre, l'objet en mouvement va visiblement trop vite, alors que l'image elle-même est juste, nette et sans saccade.
+C'est le symptôme du chapitre : rien ne ressemble à un problème de performance, tout bouge simplement deux fois trop vite. Diviser le pas par deux aurait masqué le défaut en stéréo, mais aurait inscrit la stéréo dans le code : en mono, l'objet aurait alors été deux fois trop lent.

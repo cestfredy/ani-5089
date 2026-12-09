@@ -182,6 +182,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo7 | [`chapitre-12/exo7-six_fois_un_ecran_de_bureau`](chapitre-12/exo7-six_fois_un_ecran_de_bureau) |
 | exo8 | [`chapitre-12/exo8-trois_echelles_et_une_formule`](chapitre-12/exo8-trois_echelles_et_une_formule) |
 | exo9 | [`chapitre-12/exo9-l_interrupteur_qui_diagnostique`](chapitre-12/exo9-l_interrupteur_qui_diagnostique) |
+| exo10 | [`chapitre-12/exo10-la_boucle_au_bon_endroit`](chapitre-12/exo10-la_boucle_au_bon_endroit) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
