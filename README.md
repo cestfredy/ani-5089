@@ -174,6 +174,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | Exercice | Dossier |
 |---|---|
 | exo1 | [`chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas`](chapitre-12/exo1-ce_qui_double_et_ce_qui_ne_devrait_pas) |
+| exo2 | [`chapitre-12/exo2-la_salle_qui_va_deux_fois_trop_vite`](chapitre-12/exo2-la_salle_qui_va_deux_fois_trop_vite) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
