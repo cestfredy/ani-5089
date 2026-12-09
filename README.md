@@ -178,6 +178,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo3 | [`chapitre-12/exo3-lequel_des_deux_vous_limite`](chapitre-12/exo3-lequel_des_deux_vous_limite) |
 | exo4 | [`chapitre-12/exo4-ce_qu_une_moyenne_cache`](chapitre-12/exo4-ce_qu_une_moyenne_cache) |
 | exo5 | [`chapitre-12/exo5-la_formule_a_deux_nombres`](chapitre-12/exo5-la_formule_a_deux_nombres) |
+| exo6 | [`chapitre-12/exo6-les_ordres_et_le_compteur_reste_a_zero`](chapitre-12/exo6-les_ordres_et_le_compteur_reste_a_zero) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
