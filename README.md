@@ -194,6 +194,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo4 | [`chapitre-13/exo4-le_pas_de_temps_qui_teleporte`](chapitre-13/exo4-le_pas_de_temps_qui_teleporte) |
 | exo5 | [`chapitre-13/exo5-la_rotation_par_crans_et_l_armement`](chapitre-13/exo5-la_rotation_par_crans_et_l_armement) |
 | exo6 | [`chapitre-13/exo6-les_reglages_qu_il_faut_proposer`](chapitre-13/exo6-les_reglages_qu_il_faut_proposer) |
+| exo7 | [`chapitre-13/exo7-le_vignettage_que_personne_ne_remarque`](chapitre-13/exo7-le_vignettage_que_personne_ne_remarque) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
