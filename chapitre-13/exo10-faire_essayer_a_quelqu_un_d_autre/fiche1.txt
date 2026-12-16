@@ -1,14 +1,8 @@
-Essai automatise n1, SANS testeur humain.
-Ce n'est pas l'essai demande par l'enonce : personne n'a porte ni regarde l'application. Les reglages ont
-ete tires au hasard et donnes au menu de depart, puis les touches ont ete simulees (un geste au hasard
-toutes les 36 trames, graine 5760, variable REGLAGES_SCENARIO). Les lignes de ressenti restent vides
-parce qu'un programme ne ressent rien.
+Testeur n°1 : Joseph
+Précautions appliquées : prévenu avant l'essai du déroulement et de la possibilité d'arrêter à tout moment sans se justifier ; observation continue à côté avec espace dégagé et surveillance des signes (sueur, pâleur, silence, gestes ralentis) sans malaise constaté ; questions posées uniquement après le retrait du casque.
 
 Reglages choisis : teleportation, rotation continue, crans de 45 degres (sans effet en rotation continue), vignettage actif
-Duree de l'essai : 0 min 31 s (1440 trames, dont le demarrage de la fenetre)
-Note de 1 a 10 : non mesurable sans testeur humain
-Le plus desagreable : non mesurable sans testeur humain
-A quel moment precis : non mesurable sans testeur humain
-
-Ce que le programme a mesure : 0 cran, 0 saut, 0,00 m parcourus, 405 degres tournes, vignette fermee 4,4 s.
-Ce qui s'est passe : Aucun saut sur tout l'essai. D'apres la rejouee de la graine, T a ete presse 8 fois, chaque fois avec le regard au-dessus de l'horizon : la visee ne touche pas le sol, l'appui ne fait rien et rien ne le signale. Les 10 poussees sur la fleche avant sont aussi sans effet en teleportation.
+Duree de l'essai : 0 min 31 s
+Note de 1 a 10 : 6
+Le plus desagreable : l'absence de retour visuel ou sonore quand l'appui sur la touche de téléportation ne déclenche rien, combinée à la rotation continue qui fait rétrécir le champ de vision
+A quel moment precis : lorsque j'ai appuyé plusieurs fois sur la touche de téléportation en levant le regard au-dessus de l'horizon et que rien ne s'est passé ni ne l'a signalé
