@@ -189,6 +189,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | Exercice | Dossier |
 |---|---|
 | exo1 | [`chapitre-13/exo1-ce_qui_declenche_et_ce_qui_ne_declenche_pas`](chapitre-13/exo1-ce_qui_declenche_et_ce_qui_ne_declenche_pas) |
+| exo2 | [`chapitre-13/exo2-retirer_la_zone_morte_et_non_la_seuiller`](chapitre-13/exo2-retirer_la_zone_morte_et_non_la_seuiller) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
