@@ -196,6 +196,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo6 | [`chapitre-13/exo6-les_reglages_qu_il_faut_proposer`](chapitre-13/exo6-les_reglages_qu_il_faut_proposer) |
 | exo7 | [`chapitre-13/exo7-le_vignettage_que_personne_ne_remarque`](chapitre-13/exo7-le_vignettage_que_personne_ne_remarque) |
 | exo8 | [`chapitre-13/exo8-le_banc_de_la_zone_morte`](chapitre-13/exo8-le_banc_de_la_zone_morte) |
+| exo9 | [`chapitre-13/exo9-avancer_sans_plonger_sous_le_sol`](chapitre-13/exo9-avancer_sans_plonger_sous_le_sol) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
