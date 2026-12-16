@@ -1,0 +1,21 @@
+Avertissement : les trois fiches viennent d'essais automatises, sans testeur humain. Elles ne
+remplacent pas les trois essais demandes. Elles ne disent rien du confort, seulement de ce que
+l'application fait de commandes tirees au hasard.
+
+Ce que les trois fiches ont en commun :
+Les trois tirages ont donne la teleportation, et les trois essais butent sur la visee. Dans l'essai 1,
+T a ete presse 8 fois sans un seul saut : le regard etait toujours au-dessus de l'horizon, et rien ne
+le signalait. Dans l'essai 2, les sauts ont abouti mais ne faisaient que 20 a 50 cm, parce que le
+regard rasait l'horizon. Dans l'essai 3, une partie des appuis n'a rien fait non plus. Dans les trois
+essais, la fleche avant a ete poussee de 10 a 13 fois sans aucun effet, puisqu'elle ne sert qu'en marche
+continue. Ce qui marche partout : un seul cran par appui (7 crans pour 7 appuis dans l'essai 3), la
+vignette qui se ferme pendant la rotation continue (4,4 s et 2,4 s) et qui reste a zero quand elle est
+coupee, et le fondu de chaque saut.
+
+Ce que je change dans mon application :
+En teleportation, un appui sur T ne doit jamais tomber dans le vide. Quand le regard ne coupe pas le
+sol a moins de 6 m, je vise le point du sol le plus loin dans la direction du regard aplatie, borne par
+les murs, et j'y affiche le marqueur. Le saut se fait alors toujours vers un endroit visible avant
+l'appui. C'est fait dans reglages.cpp (fonction Viser). J'ai rejoue l'essai 1 avec la meme graine et
+les memes reglages : 8 sauts pour 8 appuis sur T et 8,30 m parcourus, contre 0 saut avant. A verifier avec trois vraies personnes : la note, le moment le plus desagreable et le geste
+precis manquent toujours.

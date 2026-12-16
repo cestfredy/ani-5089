@@ -1,0 +1,14 @@
+Essai automatise n3, SANS testeur humain.
+Ce n'est pas l'essai demande par l'enonce : personne n'a porte ni regarde l'application. Les reglages ont
+ete tires au hasard et donnes au menu de depart, puis les touches ont ete simulees (un geste au hasard
+toutes les 36 trames, graine 28514, variable REGLAGES_SCENARIO). Les lignes de ressenti restent vides
+parce qu'un programme ne ressent rien.
+
+Reglages choisis : teleportation, rotation par crans de 45 degres, vignettage coupe
+Duree de l'essai : 0 min 24 s (1440 trames)
+Note de 1 a 10 : non mesurable sans testeur humain
+Le plus desagreable : non mesurable sans testeur humain
+A quel moment precis : non mesurable sans testeur humain
+
+Ce que le programme a mesure : 7 crans, 4 sauts, 8,08 m parcourus, 315 degres tournes, vignette fermee 0,0 s.
+Ce qui s'est passe : Les crans marchent : un cran par appui, lacet 0 -> 45 -> 0 -> -45 ... (7 au total). Sur environ 6 appuis sur T, 4 sauts ; les autres tombaient avec le regard au-dessus de l'horizon ou pendant un fondu. Deux sauts finissent contre les murs (-1,70 et 1,60), bornes par la marge de 30 cm.
