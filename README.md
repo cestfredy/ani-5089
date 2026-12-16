@@ -195,6 +195,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo5 | [`chapitre-13/exo5-la_rotation_par_crans_et_l_armement`](chapitre-13/exo5-la_rotation_par_crans_et_l_armement) |
 | exo6 | [`chapitre-13/exo6-les_reglages_qu_il_faut_proposer`](chapitre-13/exo6-les_reglages_qu_il_faut_proposer) |
 | exo7 | [`chapitre-13/exo7-le_vignettage_que_personne_ne_remarque`](chapitre-13/exo7-le_vignettage_que_personne_ne_remarque) |
+| exo8 | [`chapitre-13/exo8-le_banc_de_la_zone_morte`](chapitre-13/exo8-le_banc_de_la_zone_morte) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
