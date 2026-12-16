@@ -184,5 +184,11 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo9 | [`chapitre-12/exo9-l_interrupteur_qui_diagnostique`](chapitre-12/exo9-l_interrupteur_qui_diagnostique) |
 | exo10 | [`chapitre-12/exo10-la_boucle_au_bon_endroit`](chapitre-12/exo10-la_boucle_au_bon_endroit) |
 
+## chapitre-13
+
+| Exercice | Dossier |
+|---|---|
+| exo1 | [`chapitre-13/exo1-ce_qui_declenche_et_ce_qui_ne_declenche_pas`](chapitre-13/exo1-ce_qui_declenche_et_ce_qui_ne_declenche_pas) |
+
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
