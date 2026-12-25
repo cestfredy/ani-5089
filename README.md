@@ -208,6 +208,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo3 | [`chapitre-14/exo3-la_zone_confortable`](chapitre-14/exo3-la_zone_confortable) |
 | exo4 | [`chapitre-14/exo4-des_cibles_qu_on_ne_rate_pas`](chapitre-14/exo4-des_cibles_qu_on_ne_rate_pas) |
 | exo5 | [`chapitre-14/exo5-ce_qui_se_spatialise_et_ce_qui_ne_se_spatialise_pas`](chapitre-14/exo5-ce_qui_se_spatialise_et_ce_qui_ne_se_spatialise_pas) |
+| exo6 | [`chapitre-14/exo6-trois_rayons_et_la_porte_ouverte`](chapitre-14/exo6-trois_rayons_et_la_porte_ouverte) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
