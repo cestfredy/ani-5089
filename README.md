@@ -205,6 +205,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 |---|---|
 | exo1 | [`chapitre-14/exo1-combien_de_pixels_pour_une_lettre`](chapitre-14/exo1-combien_de_pixels_pour_une_lettre) |
 | exo2 | [`chapitre-14/exo2-les_quatre_ancrages`](chapitre-14/exo2-les_quatre_ancrages) |
+| exo3 | [`chapitre-14/exo3-la_zone_confortable`](chapitre-14/exo3-la_zone_confortable) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
