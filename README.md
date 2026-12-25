@@ -199,5 +199,11 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo9 | [`chapitre-13/exo9-avancer_sans_plonger_sous_le_sol`](chapitre-13/exo9-avancer_sans_plonger_sous_le_sol) |
 | exo10 | [`chapitre-13/exo10-faire_essayer_a_quelqu_un_d_autre`](chapitre-13/exo10-faire_essayer_a_quelqu_un_d_autre) |
 
+## chapitre-14
+
+| Exercice | Dossier |
+|---|---|
+| exo1 | [`chapitre-14/exo1-combien_de_pixels_pour_une_lettre`](chapitre-14/exo1-combien_de_pixels_pour_une_lettre) |
+
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
