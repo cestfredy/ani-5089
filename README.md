@@ -22,6 +22,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c2-exo2 | [`chapitre-01/exo2-la_pose_appliquee`](chapitre-01/exo2-la_pose_appliquee) |
 | c2-exo3 | [`chapitre-01/exo3-l_ordre_inverse`](chapitre-01/exo3-l_ordre_inverse) |
 | c2-exo4 | [`chapitre-01/exo4-l_inverse_d_une_pose`](chapitre-01/exo4-l_inverse_d_une_pose) |
+| c2-exo5 | [`chapitre-01/exo5-la_composition`](chapitre-01/exo5-la_composition) |
 
 ## chapitre-02
 
