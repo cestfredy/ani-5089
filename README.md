@@ -24,6 +24,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c2-exo4 | [`chapitre-01/exo4-l_inverse_d_une_pose`](chapitre-01/exo4-l_inverse_d_une_pose) |
 | c2-exo5 | [`chapitre-01/exo5-la_composition`](chapitre-01/exo5-la_composition) |
 | c2-exo6 | [`chapitre-01/exo6-le_bras_en_poses`](chapitre-01/exo6-le_bras_en_poses) |
+| c2-exo7 | [`chapitre-01/exo7-la_matrice_de_vue`](chapitre-01/exo7-la_matrice_de_vue) |
 
 ## chapitre-02
 
