@@ -20,6 +20,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c1-exo12 | [`chapitre-01/exo12-vingt_millisecondes_senties`](chapitre-01/exo12-vingt_millisecondes_senties) |
 | c1-demo1 | [`chapitre-01/demo1-le_budget_au_tableau`](chapitre-01/demo1-le_budget_au_tableau) |
 | c1-demo2 | [`chapitre-01/demo2-la_video_qui_donne_le_tournis`](chapitre-01/demo2-la_video_qui_donne_le_tournis) |
+| c1-demo3 | [`chapitre-01/demo3-le_doigt_et_le_mur`](chapitre-01/demo3-le_doigt_et_le_mur) |
 | c1-demo4 | [`chapitre-01/demo4-le_retard_reglable`](chapitre-01/demo4-le_retard_reglable) |
 | c2-exo1 | [`chapitre-01/exo1-les_trois_directions`](chapitre-01/exo1-les_trois_directions) |
 | c2-exo2 | [`chapitre-01/exo2-la_pose_appliquee`](chapitre-01/exo2-la_pose_appliquee) |
