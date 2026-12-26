@@ -220,6 +220,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 |---|---|
 | exo1 | [`chapitre-15/exo1-le_paquet_qui_arrive_en_retard`](chapitre-15/exo1-le_paquet_qui_arrive_en_retard) |
 | exo2 | [`chapitre-15/exo2-personne_ne_vous_dit_qu_il_est_parti`](chapitre-15/exo2-personne_ne_vous_dit_qu_il_est_parti) |
+| exo3 | [`chapitre-15/exo3-fiable_ou_non_fiable`](chapitre-15/exo3-fiable_ou_non_fiable) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
