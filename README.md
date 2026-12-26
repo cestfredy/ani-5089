@@ -211,6 +211,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo6 | [`chapitre-14/exo6-trois_rayons_et_la_porte_ouverte`](chapitre-14/exo6-trois_rayons_et_la_porte_ouverte) |
 | exo7 | [`chapitre-14/exo7-le_plancher_qui_evite_de_faire_mal`](chapitre-14/exo7-le_plancher_qui_evite_de_faire_mal) |
 | exo8 | [`chapitre-14/exo8-un_panneau_qu_on_lit_vraiment`](chapitre-14/exo8-un_panneau_qu_on_lit_vraiment) |
+| exo9 | [`chapitre-14/exo9-le_menu_qu_on_porte_au_poignet`](chapitre-14/exo9-le_menu_qu_on_porte_au_poignet) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
