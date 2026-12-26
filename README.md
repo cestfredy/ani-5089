@@ -27,6 +27,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c2-exo7 | [`chapitre-01/exo7-la_matrice_de_vue`](chapitre-01/exo7-la_matrice_de_vue) |
 | c2-exo8 | [`chapitre-01/exo8-l_extrapolation`](chapitre-01/exo8-l_extrapolation) |
 | c2-exo9 | [`chapitre-01/exo9-le_chemin_court`](chapitre-01/exo9-le_chemin_court) |
+| c2-exo10 | [`chapitre-01/exo10-les_trois_espaces_dessines`](chapitre-01/exo10-les_trois_espaces_dessines) |
 
 ## chapitre-02
 
