@@ -227,6 +227,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo7 | [`chapitre-15/exo7-la_propriete_par_objet`](chapitre-15/exo7-la_propriete_par_objet) |
 | exo8 | [`chapitre-15/exo8-se_trouver_sans_adresse_ip`](chapitre-15/exo8-se_trouver_sans_adresse_ip) |
 | exo9 | [`chapitre-15/exo9-trois_cubes_et_une_couleur`](chapitre-15/exo9-trois_cubes_et_une_couleur) |
+| exo10 | [`chapitre-15/exo10-le_banc_du_debit_et_du_glissement`](chapitre-15/exo10-le_banc_du_debit_et_du_glissement) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.

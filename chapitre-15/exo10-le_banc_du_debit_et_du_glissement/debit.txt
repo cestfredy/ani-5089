@@ -1,0 +1,8 @@
+personnes : 1, cadence : 20, octets : 92, debit : 1840
+personnes : 2, cadence : 20, octets : 92, debit : 3680
+personnes : 4, cadence : 20, octets : 92, debit : 7360
+personnes : 8, cadence : 20, octets : 92, debit : 14720
+personnes : 1, cadence : 72, octets : 92, debit : 6624
+personnes : 2, cadence : 72, octets : 92, debit : 13248
+personnes : 4, cadence : 72, octets : 92, debit : 26496
+personnes : 8, cadence : 72, octets : 92, debit : 52992

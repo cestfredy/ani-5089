@@ -1,0 +1,12 @@
+image : 148, fraction : 320, position : 320
+image : 149, fraction : 660, position : 660
+image : 150, fraction : 0, position : 0
+image : 151, fraction : 580, position : 580
+image : 152, fraction : 0, position : 0
+image : 153, fraction : 460, position : 460
+image : 154, fraction : 0, position : 0
+image : 155, fraction : 680, position : 680
+image : 156, fraction : 0, position : 0
+image : 157, fraction : 500, position : 500
+image : 158, fraction : 0, position : 0
+image : 159, fraction : 360, position : 360
