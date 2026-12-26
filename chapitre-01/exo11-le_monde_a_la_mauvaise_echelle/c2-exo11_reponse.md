@@ -4,13 +4,13 @@
 
 Le programme lit un facteur d'échelle et affiche les dimensions de ma salle (celle du plan de c1-exo10) et de son mobilier, multipliées par ce facteur.
 
-Chaque personne a testé une échelle sans en connaître la valeur : pendant l'essai, les échelles s'appelaient seulement A, B et C. La correspondance (A = 1,4 ; B = 1 ; C = 0,7) ne leur a été donnée qu'après leur réponse.
+Pour que les trois personnes voient la salle et ne lisent pas seulement des nombres, je leur ai montré la même salle, avec les mêmes facteurs, en 3D dans `salle.exe` (c2-demo4). C'est la même séance pour les deux rendus. Chaque personne a vu une seule échelle sans en connaître la valeur : pendant l'essai, les échelles s'appelaient seulement A, B et C. La correspondance (A = 1,4 ; B = 0,7 ; C = 1) ne leur a été donnée qu'après leur réponse. Les tableaux de dimensions plus bas sont ceux de ces trois facteurs.
 
 | Personne | Échelle testée | Facteur réel | Ses mots |
 |---|---|---|---|
 | Joseph | A | 1,4 | « La pièce paraît vraiment grande. Les objets ont l'air loin, même quand ils sont juste devant moi. » |
-| Siméon | B | 1 | « Les proportions me semblent normales. J'arrive à estimer les distances sans trop hésiter. » |
-| Kevin | C | 0,7 | « Tout semble petit et rapproché. J'ai l'impression que les meubles sont miniatures. » |
+| Siméon | C | 1 | « Les proportions me semblent normales. J'arrive à estimer les distances sans trop hésiter. » |
+| Kevin | B | 0,7 | « Tout semble petit et rapproché. J'ai l'impression que les meubles sont miniatures. » |
 
 Les réactions suivent le facteur, alors qu'aucune des trois personnes ne le connaissait. L'échelle 1 est la seule qui passe inaperçue : Siméon ne dit rien de la taille, il dit seulement qu'il estime bien les distances. À 0,7, la salle devient une maison de poupée. À 1,4, elle s'agrandit, et Joseph le ressent surtout dans les distances (« même quand ils sont juste devant moi »). Personne n'a parlé de nombres, ni dit « c'est 40 % trop grand » : chacun décrit une sensation. C'est ce que dit le chapitre : une mauvaise échelle ne donne aucune erreur, elle se sent, et c'est le corps qui mesure, avec sa hauteur des yeux et l'écart entre ses yeux comme règle.
 
