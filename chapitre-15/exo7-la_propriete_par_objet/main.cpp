@@ -32,12 +32,12 @@ int main() {
         }
         std::string verdict;
         if (action == "SAISIR") {
-            if (*proprietaire == hote) {
-                verdict = "ACCORDE";
-                *proprietaire = acteur;
-            } else if (*proprietaire == acteur) {
+            if (*proprietaire == acteur) {
                 verdict = "DEJA A VOUS";
                 ++refus;
+            } else if (*proprietaire == hote) {
+                verdict = "ACCORDE";
+                *proprietaire = acteur;
             } else {
                 verdict = "TENU PAR " + *proprietaire;
                 ++refus;
