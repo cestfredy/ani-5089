@@ -18,6 +18,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c1-exo10 | [`chapitre-01/exo10-le_plan_de_votre_salle`](chapitre-01/exo10-le_plan_de_votre_salle) |
 | c1-exo11 | [`chapitre-01/exo11-l_enquete`](chapitre-01/exo11-l_enquete) |
 | c1-exo12 | [`chapitre-01/exo12-vingt_millisecondes_senties`](chapitre-01/exo12-vingt_millisecondes_senties) |
+| c1-demo1 | [`chapitre-01/demo1-le_budget_au_tableau`](chapitre-01/demo1-le_budget_au_tableau) |
 | c1-demo4 | [`chapitre-01/demo4-le_retard_reglable`](chapitre-01/demo4-le_retard_reglable) |
 | c2-exo1 | [`chapitre-01/exo1-les_trois_directions`](chapitre-01/exo1-les_trois_directions) |
 | c2-exo2 | [`chapitre-01/exo2-la_pose_appliquee`](chapitre-01/exo2-la_pose_appliquee) |
