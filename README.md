@@ -223,6 +223,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo3 | [`chapitre-15/exo3-fiable_ou_non_fiable`](chapitre-15/exo3-fiable_ou_non_fiable) |
 | exo4 | [`chapitre-15/exo4-ne_pas_se_dessiner_soi_meme`](chapitre-15/exo4-ne_pas_se_dessiner_soi_meme) |
 | exo5 | [`chapitre-15/exo5-ce_que_pese_une_personne`](chapitre-15/exo5-ce_que_pese_une_personne) |
+| exo6 | [`chapitre-15/exo6-remplir_entre_les_points`](chapitre-15/exo6-remplir_entre_les_points) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
