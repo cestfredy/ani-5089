@@ -31,6 +31,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | c2-exo10 | [`chapitre-01/exo10-les_trois_espaces_dessines`](chapitre-01/exo10-les_trois_espaces_dessines) |
 | c2-exo11 | [`chapitre-01/exo11-le_monde_a_la_mauvaise_echelle`](chapitre-01/exo11-le_monde_a_la_mauvaise_echelle) |
 | c2-exo12 | [`chapitre-01/exo12-la_borne_de_cent_millisecondes`](chapitre-01/exo12-la_borne_de_cent_millisecondes) |
+| c2-demo1 | [`chapitre-01/demo1-les_deux_ordres`](chapitre-01/demo1-les_deux_ordres) |
 | c2-demo2 | [`chapitre-01/demo2-l_inversion_qui_ment`](chapitre-01/demo2-l_inversion_qui_ment) |
 | c2-demo3 | [`chapitre-01/demo3-le_tour_complet_a_l_envers`](chapitre-01/demo3-le_tour_complet_a_l_envers) |
 
