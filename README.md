@@ -214,5 +214,11 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo9 | [`chapitre-14/exo9-le_menu_qu_on_porte_au_poignet`](chapitre-14/exo9-le_menu_qu_on_porte_au_poignet) |
 | exo10 | [`chapitre-14/exo10-une_source_fixe_une_tete_qui_tourne`](chapitre-14/exo10-une_source_fixe_une_tete_qui_tourne) |
 
+## chapitre-15
+
+| Exercice | Dossier |
+|---|---|
+| exo1 | [`chapitre-15/exo1-le_paquet_qui_arrive_en_retard`](chapitre-15/exo1-le_paquet_qui_arrive_en_retard) |
+
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
