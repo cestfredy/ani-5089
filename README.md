@@ -225,6 +225,7 @@ Ici, j'ai fait dossier par exercice, au chemin exact demandé pour chacun.
 | exo5 | [`chapitre-15/exo5-ce_que_pese_une_personne`](chapitre-15/exo5-ce_que_pese_une_personne) |
 | exo6 | [`chapitre-15/exo6-remplir_entre_les_points`](chapitre-15/exo6-remplir_entre_les_points) |
 | exo7 | [`chapitre-15/exo7-la_propriete_par_objet`](chapitre-15/exo7-la_propriete_par_objet) |
+| exo8 | [`chapitre-15/exo8-se_trouver_sans_adresse_ip`](chapitre-15/exo8-se_trouver_sans_adresse_ip) |
 
 
 Compilateur : g++ (MSYS2 UCRT64), C++17.
